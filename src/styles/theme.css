@@ -1,0 +1,118 @@
+/* ========== 纯蓝系 + 纯金系 分离主题（禁止蓝黄混渐变） ========== */
+:root {
+  /* 🔵 蓝色系（天空·宝蓝，更亮，仅蓝色内部深浅混用） */
+  --blue-50:  #eff4ff;   /* 最淡蓝，浅色背景 */
+  --blue-100: #dbe7ff;   /* 淡蓝，hover底色 */
+  --blue-200: #bfd4ff;   /* 浅蓝描边 */
+  --blue-300: #7ca7ff;   /* 浅亮蓝 */
+  --blue-400: #3b82f6;   /* 亮蓝 */
+  --blue-500: #2563eb;   /* 主色·天空蓝（最亮主蓝） */
+  --blue-600: #1d4ed8;   /* 次主·宝蓝 */
+  --blue-700: #1e40af;   /* 主深蓝 */
+  --blue-800: #1e3a8a;   /* 极深蓝（厚重/标题） */
+
+  /* 🟡 金色系（仅黄色内部深浅混用） */
+  --gold-50:  #fffbea;   /* 最淡金 */
+  --gold-100: #fff4c4;   /* 淡金，提示色 */
+  --gold-300: #ffd666;   /* 浅亮金 */
+  --gold-500: #f5c032;   /* 主色·正金 */
+  --gold-600: #e2a912;   /* 深金 */
+  --gold-700: #b8860b;   /* 暗金，复古 */
+
+  /* 中性色 */
+  --bg-page:   #f5f7fb;   /* 页面背景：冷米白（偏蓝调） */
+  --bg-card:   #ffffff;   /* 卡片底 */
+  --text-main: #0f1a2b;   /* 主文字：深蓝黑 */
+  --text-sub:  #334155;   /* 次文字 */
+  --text-dim:  #64748b;   /* 次要/说明 */
+  --border:    #d7deea;   /* 描边：冷灰蓝 */
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'KaiTi', 'STKaiti', '楷体', serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+#app {
+  min-height: 100vh;
+}
+
+/* 所有业务页面统一四周留白 */
+.home-page,
+.culture-page,
+.tutorial-page,
+.ai-page,
+.upload-page,
+.card-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 56px 48px;
+}
+
+/* ===== Element Plus 覆盖 ===== */
+/* 主按钮：纯蓝系渐变（浅蓝→深蓝） */
+.el-button--primary {
+  --el-button-bg-color: var(--blue-500);
+  --el-button-border-color: var(--blue-500);
+  --el-button-hover-bg-color: var(--blue-400);
+  --el-button-hover-border-color: var(--blue-400);
+  background: linear-gradient(135deg, var(--blue-400), var(--blue-600)) !important;
+  border: none !important;
+}
+
+/* 危险/警示按钮：纯金系渐变（浅金→深金） */
+.el-button--danger {
+  --el-button-bg-color: var(--gold-500);
+  --el-button-border-color: var(--gold-500);
+  --el-button-hover-bg-color: var(--gold-300);
+  --el-button-hover-border-color: var(--gold-300);
+  background: linear-gradient(135deg, var(--gold-300), var(--gold-600)) !important;
+  border: none !important;
+  color: var(--text-main) !important;
+}
+
+.el-card {
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+}
+
+.el-input__wrapper {
+  background-color: #fff;
+  box-shadow: 0 0 0 1px var(--border) inset;
+}
+
+.el-input__wrapper.is-focus {
+  box-shadow: 0 0 0 1px var(--blue-500) inset;
+}
+
+.el-tag {
+  border-radius: 6px;
+}
+
+/* ===== 滚动条：纯蓝 ===== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-page);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--blue-500);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--blue-400);
+}

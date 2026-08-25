@@ -1,0 +1,41 @@
+# ==================== 前端 ====================
+node_modules/
+dist/
+*.local
+.vscode/
+.DS_Store
+
+# ==================== 环境变量 / 敏感信息 ====================
+.env
+.env.local
+.env.*.local
+
+# ==================== 后端 Python ====================
+步入世界/.venv/
+步入世界/venv/
+步入世界/__pycache__/
+步入世界/myapp/__pycache__/
+步入世界/myapp/migrations/__pycache__/
+步入世界/mysite/__pycache__/
+步入世界/staticfiles/
+__pycache__/
+*.pyc
+*.pyo
+
+# ==================== 数据库 ====================
+步入世界/db.sqlite3
+*.db
+*.sqlite3
+
+# ==================== 部署产物 ====================
+*.tar.gz
+*.zip
+步入世界/burushijie-deploy.tar.gz
+步入世界/backups/
+
+# ==================== IDE / 系统 ====================
+.idea/
+.vscode/
+*.swp
+*.swo
+Thumbs.db
